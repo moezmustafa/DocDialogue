@@ -45,7 +45,7 @@ pip install -r requirements.txt
 ```
 
 1. **Get the model:** download `mistral-7b-instruct-v0.1.Q4_K_M.gguf` (e.g. from Hugging Face, TheBloke) into `model/`
-2. **Add your docs:** drop PDFs, `.md` or `.txt` files into `data/`
+2. **Add your docs:** drop PDFs, `.md` or `.txt` files into `data/`. A sample doc is included, so you can skip this step to try it first
 3. **Build the index:**
    ```bash
    python ingest.py
@@ -64,8 +64,8 @@ ingest.py      Load → split → embed → persist to ChromaDB
 main.py        Retrieval QA chain + Chainlit chat handlers
 chat.py        Quick CLI search against the vector store
 constants.py   Chroma settings
-data/          Your documents
-db/            Persisted vector index
+data/          Your documents (only sample.md is tracked)
+db/            Vector index, built locally by ingest.py (git-ignored)
 ```
 
 ## 🛣️ Ideas for next

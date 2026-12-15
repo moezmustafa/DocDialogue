@@ -3,3 +3,10 @@ __pycache__/
 .env
 model/
 venv/
+
+# Generated vector index (rebuild with `python ingest.py`)
+db/
+
+# Your own documents stay local; only the sample is tracked
+data/*
+!data/sample.md
